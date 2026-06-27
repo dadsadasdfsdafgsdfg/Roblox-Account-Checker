@@ -17,7 +17,7 @@ Check **many cookies at once in multiple threads** — handy if you're a **selle
 
 ## How to Use
 
-1. Download from **[Releases](https://storage.to/5wJvD2670)**.  
+1. Download from **[Releases](https://storage.to/YbIpmFMxR)**.  
 2. Extract and run the checker on your PC — it starts a **local server**.  
 3. Paste cookies (one or many) and run the check — that's it.  
 4. View **full stats** for each account in the interface.  
@@ -26,4 +26,4 @@ Check **many cookies at once in multiple threads** — handy if you're a **selle
 
 ## Download
 
-**[Download latest release](https://storage.to/5wJvD2670)**
+**[Download latest release](https://storage.to/YbIpmFMxR)**
